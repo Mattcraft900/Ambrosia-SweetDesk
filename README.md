@@ -1,4 +1,6 @@
-# Ambrosia SweetDesk
+# Ambrosia SweetDesk [COPY]
+
+*Note: This repo is a clone of the one used during development. The development repo was hosted on Logan's student account, which was to be terminated shortly after his graduation. No functional differences have been made to the repo's contents; only this README.md has been altered since the cloning shortly after projection completion.*
 
 **Ambrosia SweetDesk** is a modern, lightweight help desk and ticket management plugin for WordPress. It is designed to provide businesses with a centralized platform for managing customer support requests, tracking employee performance, organizing clients and teams, and generating actionable analytics—all from within the WordPress admin dashboard.
 
